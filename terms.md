@@ -1,0 +1,1 @@
+This application is a personal finance tool used solely by its owner. No data is collected, shared, or sold to third parties. Bank account data is accessed only by the account owner for personal budgeting purposes.
